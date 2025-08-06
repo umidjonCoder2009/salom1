@@ -1,0 +1,165 @@
+/* Qidiruv inputi uchun stil */
+.searchInput {
+    width: 80%; /* Inputning uzunligini oshirdik */
+    max-width: 900px; /* Maksimal uzunlikni belgiladik */
+    padding: 12px 20px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+    margin: 20px auto 0; /* Topdan 20px bo'shliq, pastga bo'shliq yo'q */
+    display: block;
+    position: relative; /* Inputni yuqoriga joylashtirish uchun */
+    top: -50px; /* Yuqoriga 20px yuqorilab turadi */
+}
+
+/* Inputning markazga joylashishini ta'minlash uchun */
+input[type="text"] {
+    display: block;
+    margin: 0 auto; /* Markazlashtirish */
+}
+
+.searchInput:focus {
+    border-color: #007bff; /* Fokus holatida chegara rangi */
+}
+
+.searchInput::placeholder {
+    color: #aaa;
+    font-style: italic;
+}
+
+/* Kartalar ro'yxati uchun konteyner */
+.CardList1 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 ta kartani bir qatorga joylashtirish */
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Har bir karta */
+.card2 {
+    margin-top: 8vw;
+    background-color: black;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card2:hover {
+    transform: translateY(-5px); /* Hoverda karta biroz ko'tariladi */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card2 img {
+    width: 100%;
+    max-width: 200px; /* Rasmlar maksimal kengligi */
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card2 h2 {
+    font-size: 18px;
+    color: #333;
+    margin: 10px 0;
+}
+
+.card2 p {
+    color: #555;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.card2 p:first-child {
+    font-weight: bold; /* Birinchi qiymat (brand) uchun semibold */
+}
+
+/* Agar kartalar bo'lmasa */
+.CardList1 p {
+    font-size: 18px;
+    text-align: center;
+    color: #ff0000;
+}
+
+/* 5 ta karta bo'lsa, keyin pastda bo'lishi uchun */
+.CardList1::after {
+    content: '';
+    display: block;
+    grid-column: span 5; /* 5 kartani pastga cho'zish */
+    margin-top: 20px; /* Bo'shliq */
+}
+
+/* Media Queries */
+
+/* 📱 Small devices (mobile) */
+@media (max-width: 600px) {
+    .searchInput {
+        width: 95%; /* Inputni to'liq ekran kengligida joylashtirish */
+        top: 0; /* Yuqoriga ko'tarilishi kerak emas */
+    }
+
+    .CardList1 {
+        grid-template-columns: 1fr; /* Bir qatorda faqat bitta karta */
+        gap: 10px;
+    }
+
+    .card2 {
+        margin-top: 4vw; /* Kichik ekranlar uchun yaxshiroq joylashish */
+        padding: 15px;
+    }
+
+    .card2 img {
+        max-width: 100%; /* Rasmni ekranga moslashtirish */
+    }
+
+    .card2 h2 {
+        font-size: 16px; /* Matnni kichikroq qilish */
+    }
+
+    .card2 p {
+        font-size: 12px; /* Matnni kichikroq qilish */
+    }
+}
+
+/* 📱 Tablet (medium-sized devices) */
+@media (max-width: 768px) {
+    .CardList1 {
+        grid-template-columns: repeat(2, 1fr); /* 2 ta kartani bir qatorga joylashtirish */
+    }
+
+    .card2 {
+        margin-top: 6vw;
+    }
+
+    .card2 img {
+        max-width: 150px; /* Rasm kengligini kichiklashtirish */
+    }
+
+    .card2 h2 {
+        font-size: 16px;
+    }
+
+    .card2 p {
+        font-size: 13px;
+    }
+}
+
+/* 💻 Desktop (large devices) */
+@media (min-width: 1024px) {
+    .CardList1 {
+        grid-template-columns: repeat(5, 1fr); /* 5 ta karta bir qatorga joylashadi */
+    }
+
+    .card2 {
+        margin-top: 8vw;
+    }
+}

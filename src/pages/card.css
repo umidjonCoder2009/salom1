@@ -1,0 +1,301 @@
+.CardList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px;
+    justify-content: center;
+}
+
+.card {
+    border-radius: 8px;
+    overflow: hidden;
+    width: calc(20% - 20px);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+}
+
+.card img {
+    border-radius: 1vw;
+    max-width: 15vw;
+    max-height: 15vw;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.action-icons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    width: 100%;
+    padding: 5px 10px;
+}
+
+
+.product-page {
+    margin-top: 12vw;
+    margin-left: 2vw;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.product-image-section {
+    flex: 1;
+    margin-right: 20px;
+}
+
+.product-image-section img.main-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.additional-images {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.additional-images img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.additional-images img:hover {
+    transform: scale(1.1);
+}
+
+.product-details {
+    flex: 1.5;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-details h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.ratings {
+    font-size: 18px;
+    color: #f39c12;
+}
+
+.price-section {
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.price {
+    color: red;
+}
+
+.discount-price {
+    text-decoration: line-through;
+    color: #e74c3c;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.storage-options {
+    margin-top: 20px;
+}
+
+.storage-options p {
+    font-weight: bold;
+}
+
+.storage-options button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.storage-options button:hover {
+    background-color: #2980b9;
+}
+
+.specifications p {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.specifications button {
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.seller-info p {
+    font-size: 16px;
+    margin-top: 10px;
+    color: #555;
+}
+
+.card-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+
+.icon-btn {
+    cursor: pointer;
+    font-size: 20px;
+    padding: 6px;
+    border-radius: 50%;
+    background-color: #eee;
+    transition: background-color 0.3s ease;
+}
+
+.icon-btn:hover {
+    background-color: #ddd;
+}
+
+.icon-btn.clicked {
+    background-color: #4caf50;
+    color: white;
+}
+
+
+.mudatli-btn {
+    cursor: pointer;
+    padding: 6px 12px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    background-color: #f0f0f0;
+    transition: all 0.3s ease;
+}
+
+.mudatli-btn:hover {
+    background-color: #ddd;
+}
+
+.mudatli-btn.clicked {
+    background-color: #4caf50;
+    color: white;
+}
+
+.cart-button .mudatli {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.muddat {
+    border: 1px solid #d35400;
+    width: 10vw;
+    border-radius: 8px;
+    height: 3vw;
+    color: #d35400;
+}
+
+.icon {
+    border: 2px solid rgb(81, 81, 81);
+    border-radius: 7px;
+    width: 2vw;
+    height: 2vw;
+}
+
+
+@media (max-width: 1200px) {
+    .product-page {
+        margin-top: 8vw;
+        margin-left: 2vw;
+    }
+
+    .product-image-section,
+    .product-details {
+        flex: 1;
+        margin-right: 0;
+    }
+
+    .card {
+        width: calc(33.33% - 20px);
+    }
+}
+
+@media (max-width: 992px) {
+    .product-page {
+        margin-top: 10vw;
+        flex-direction: column;
+    }
+
+    .card {
+        width: calc(50% - 20px);
+    }
+
+    .additional-images img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .product-details h1 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    .product-page {
+        flex-direction: column;
+        margin-top: 5vw;
+    }
+
+    .card {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .product-details h1 {
+        font-size: 22px;
+    }
+
+    .additional-images img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .action-icons {
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .muddat {
+        width: 50vw;
+        height: 5vw;
+    }
+
+    .icon {
+        width: 4vw;
+        height: 4vw;
+    }
+}

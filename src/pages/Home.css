@@ -1,0 +1,128 @@
+.mySwiper {
+    margin-top: 10vw;
+    width: 70vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-left: 7vw;
+    gap: 2vw;
+    text-align: center;
+}
+
+.logo2 {
+    margin-top: 9vw;
+    margin-right: 2vw;
+    border-radius: 1vw;
+    width: 15vw;
+    min-width: 150px;
+    padding: 1vw;
+    border: 2px solid red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5vw;
+    background-color: white;
+}
+
+.logo2>img {
+    width: 10vw;
+    max-width: 100px;
+    height: auto;
+}
+
+.logo2>h1 {
+    font-size: 1.2vw;
+    font-weight: bold;
+}
+
+.logo2>p {
+    color: rgb(73, 73, 73);
+    font-size: 1vw;
+}
+
+.logo2>h2 {
+    color: black;
+    font-size: 1vw;
+}
+
+.logo2>h3 {
+    color: black;
+    background: rgb(255, 238, 0);
+    padding: 0.3vw 0.6vw;
+    font-size: 0.9vw;
+    border-radius: 0.3vw;
+}
+
+.hamma-maxsulot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+@media (max-width: 768px) {
+    .mySwiper {
+        margin-top: 5vw;
+        width: 80vw;
+        margin-left: 5vw;
+    }
+
+    .logo2 {
+        margin-top: 7vw;
+        width: 30vw;
+        min-width: 120px;
+        padding: 2vw;
+    }
+
+    .logo2>img {
+        width: 20vw;
+        max-width: 80px;
+    }
+
+    .logo2>h1 {
+        font-size: 3vw;
+    }
+
+    .logo2>p, .logo2>h2, .logo2>h3 {
+        font-size: 3vw;
+    }
+
+    .hamma-maxsulot {
+        flex-direction: column;
+    }
+}
+
+
+@media (max-width: 350px) {
+    .mySwiper {
+        margin-top: 7vw;
+        width: 90vw;
+        margin-left: 3vw;
+    }
+
+    .logo2 {
+        margin-top: 6vw;
+        width: 40vw;
+        min-width: 100px;
+        padding: 2.5vw;
+    }
+
+    .logo2>img {
+        width: 25vw;
+        max-width: 60px;
+    }
+
+    .logo2>h1 {
+        font-size: 4vw;
+    }
+
+    .logo2>p, .logo2>h2, .logo2>h3 {
+        font-size: 4vw;
+    }
+
+    .hamma-maxsulot {
+        flex-direction: column;
+        align-items: center;
+    }
+}
